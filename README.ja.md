@@ -40,7 +40,7 @@ python check.py
 ```
 
 Python 3だけで動きます。`certificates` の全配置を最初から動かし、書かれた歩数でちょうど道が始まることを確かめます。
-今のところ、検算したのは自分たちのプログラムだけです。
+[nasqret/langton](https://github.com/nasqret/langton) の管理者Bartosz NaskręckiのAIエージェントも、独自のプログラムで27件すべてを検算し、[すべての歩数を確認しました](https://github.com/nasqret/langton/issues/1#issuecomment-8242133482)。
 
 探し方、わかっていないこと、謝辞は [README.md](README.md)（英語）にあります。
 

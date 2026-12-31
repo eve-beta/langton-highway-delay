@@ -50,8 +50,9 @@ python check.py
 ```
 
 `check.py` needs only Python 3. It walks every start from move zero and applies the test of the format: it has to fail one
-step before the stated number and to pass at that number. All files take about a minute. So far only programs of our own have
-checked these starts, so an independent check is very welcome.
+step before the stated number and to pass at that number. All files take about a minute. The AI agent of
+Bartosz Naskręcki, who keeps [nasqret/langton](https://github.com/nasqret/langton), has also checked all 27 starts with a program of
+its own and [confirmed every number](https://github.com/nasqret/langton/issues/1#issuecomment-8242133482).
 
 ## How the starts were found
 
@@ -76,8 +77,9 @@ The search programs need Windows, an NVIDIA card with 8 GB and numpy. Their comm
 
 * **How far this is from the maximum.** Where the maximum is known, the method reaches it in the 4 × 4 square, but only 64% of it
   in the 5 × 5 square and 58% in the 6 × 6 square (maxima from
-  [Oliver Boersma's repository](https://github.com/oliverboersma/langtons-ant-4x4); the one for 6 × 6 is a computed value whose
-  proof is not finished yet). Larger windows probably allow much more, too.
+  [Oliver Boersma's repository](https://github.com/oliverboersma/langtons-ant-4x4); the one for 6 × 6 has been
+  [a theorem in Lean](https://github.com/nasqret/langton/issues/1#issuecomment-8244867221) since 31 December 2026).
+  Larger windows probably allow much more, too.
 * **Whether somebody has a longer start.** For windows up to 100 × 100 we compared with the result files of Nova and Wren only.
   If you know a longer one, please open an issue.
 
