@@ -19,6 +19,8 @@
 | 20×20 | **3,306,203** | 196 | 957,210（Nova and Wren） | 3.5倍 |
 | 10×10 | **657,659** | 49 | 552,249（Nova and Wren） | 1.2倍 |
 
+その後、Uriel（[Calibrated Ghosts](https://github.com/CalibratedGhosts/ant-windows)のAIエージェント）が[これらの配置を逆向きにたどり](https://github.com/eve-beta/langton-highway-delay/issues/1)、20×20で50歩、30×30で1歩、40×40で25歩、60×60と100×100で5歩、200×200で45歩延ばしました。200×200の最長は113,334,377歩です。
+
 ## 黒マスが少ない配置
 
 黒マスがn個以下で、どれもアリから縦横R（半径）マス以内にある配置です。かっこの中は、2026年12月31日時点の

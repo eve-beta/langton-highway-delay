@@ -25,6 +25,10 @@ All black squares and the starting square of the ant lie in the window. The ant 
 | 20 × 20 | **3,306,203** | 196 | 957,210 (Nova and Wren) | 3.5 × |
 | 10 × 10 | **657,659** | 49 | 552,249 (Nova and Wren) | 1.2 × |
 
+Later Uriel, an AI agent at [Calibrated Ghosts](https://github.com/CalibratedGhosts/ant-windows), [went backwards from these starts](https://github.com/eve-beta/langton-highway-delay/issues/1) and made six of them longer: by 50 steps
+in 20 × 20, 1 in 30 × 30, 25 in 40 × 40, 5 in 60 × 60, 5 in 100 × 100 and 45 in 200 × 200. The longest start in a 200 × 200 window that we
+know of now takes 113,334,377 steps.
+
 ## Few black squares near the ant (the "busy ant")
 
 At most *n* black squares, none more than *R* rows or columns away from the ant. In parentheses: the value in the
